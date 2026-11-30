@@ -45,7 +45,7 @@ can quickly set up and try out a basic flow.
 
 1. Download and extract the required base products:
 
-    - WSO2 Identity Server -7.1.0 ,7.0.0
+    - WSO2 Identity Server - 7.3.0, 7.2.0, 7.1.0, 7.0.0
 
 ### Installing WSO2 Open Banking IAM Accelerator
 
