@@ -78,7 +78,7 @@ WSO2 Open Banking Accelerator supports Accounts flow, Payments flow and Confirma
 13. Select the endpoint types; **Dynamic Endpoints** and click Save.  
     ![dynamic-endpoint.png](../../assets/img/get-started/quick-start-guide/deploy-apis/dynamic-endpoint.png)
 
-14. Add [JWT claim based access validation](https://apim.docs.wso2.com/en/latest/design/api-policies/regular-gateway-policies/jwt-claim-based-access-validator/).
+14. Add [JWT claim based access validation](https://apim.docs.wso2.com/en/latest/api-gateway/policies/jwt-claim-based-access-validator/).
 
     Use **aut** as the Access verification claim name and value from below.
 
