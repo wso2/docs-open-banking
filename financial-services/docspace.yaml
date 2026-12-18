@@ -1,5 +1,5 @@
 # Doc space manifest of Open Banking (schemas/docspace.schema.json in the
-# Platform), from the approved model (.scratch/open-banking-model/map.md).
+# Platform).
 # The same file on docs-v2/main and every release branch: the main line's is
 # the one compose reads.
 schemaVersion: 1
@@ -16,7 +16,7 @@ home: solutions
 # Model decision 11: a placeholder team, still to be created.
 owners:
   team: open-banking-docs
-repo: hevayo/docs-open-banking
+repo: wso2/docs-open-banking
 editLinks: true
 issues:
   repo: wso2/docs-open-banking
